@@ -1,0 +1,19 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.so
+# Virtual envs
+.venv/
+venv/
+.env
+C:\mp_env
+# Packaging
+dist/
+build/
+*.spec
+# IDEs
+.vscode/
+.idea/
+# OS
+.DS_Store
+Thumbs.db
